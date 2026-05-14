@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Book Library</h1>
+
+    <!-- Add / Edit Form -->
+    <section class="form-section">
+      <h2 id="form-title">Add a Book</h2>
+      <form id="book-form">
+        <input type="hidden" id="edit-id" />
+        <div class="form-group">
+          <label for="title">Title</label>
+          <input type="text" id="title" placeholder="Book title" required />
+        </div>
+        <div class="form-group">
+          <label for="author">Author</label>
+          <input type="text" id="author" placeholder="Author name" required />
+        </div>
+        <div class="form-group">
+          <label for="genre">Genre</label>
+          <input type="text" id="genre" placeholder="Genre" required />
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="submit-btn">Add Book</button>
+          <button type="button" id="cancel-btn" class="hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Book List -->
+    <section class="list-section">
+      <h2>My Library</h2>
+      <div id="book-list" class="book-grid"></div>
+    </section>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal">
+      <h2>Edit Book</h2>
+      <form id="edit-form">
+        <div class="form-group">
+          <label for="edit-title">Title</label>
+          <input type="text" id="edit-title" required />
+        </div>
+        <div class="form-group">
+          <label for="edit-author">Author</label>
+          <input type="text" id="edit-author" required />
+        </div>
+        <div class="form-group">
+          <label for="edit-genre">Genre</label>
+          <input type="text" id="edit-genre" required />
+        </div>
+        <div class="form-actions">
+          <button type="submit">Save Changes</button>
+          <button type="button" id="modal-cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
